@@ -1,0 +1,43 @@
+[
+  {
+    "header": "Nombre completo",
+    "allowSort": true,
+    "currentSort": true,
+    "sortAsc": true,
+    "type": "link",
+    "key": "name"
+  },
+  {
+    "header": "Programas",
+    "allowSort": true,
+    "currentSort": false,
+    "sortAsc": true,
+    "className": "center",
+    "type": "number",
+    "key": "countPrograms"
+  },
+  {
+    "header": "Hospital",
+    "allowSort": true,
+    "currentSort": false,
+    "sortAsc": true,
+    "key": "hospitalName"
+  },
+  {
+    "header": "En marcha",
+    "allowSort": true,
+    "currentSort": false,
+    "sortAsc": true,
+    "className": "center",
+    "type": "booleanBadge",
+    "key": "programOnProgress"
+  },
+  {
+    "header": "Nivel",
+    "allowSort": true,
+    "currentSort": false,
+    "sortAsc": true,
+    "className": "center",
+    "key": "level"
+  }
+]

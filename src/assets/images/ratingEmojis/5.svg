@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="45.994" height="53.568" viewBox="0 0 45.994 53.568">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectángulo_3204" data-name="Rectángulo 3204" width="45.994" height="53.568" fill="none"/>
+    </clipPath>
+  </defs>
+  <g id="_5" data-name="5" transform="translate(0 0)">
+    <g id="Grupo_5728" data-name="Grupo 5728" transform="translate(0 0)" clip-path="url(#clip-path)">
+      <path id="Trazado_8367" data-name="Trazado 8367" d="M48.557,82.379l2.226,27.144c.423,7.537,11.231,11.237,19.861,10.008-10.124-5.018-16.966-18.789-22.086-37.152" transform="translate(-43.09 -73.105)" fill="#acacd1"/>
+      <path id="Trazado_8368" data-name="Trazado 8368" d="M45.994,23A23,23,0,1,1,23,0a23,23,0,0,1,23,23" fill="#a4f395"/>
+      <path id="Trazado_8369" data-name="Trazado 8369" d="M45.994,90.276a23,23,0,1,1-23-23,23,23,0,0,1,23,23" transform="translate(0 -59.705)" fill="#7bffa9"/>
+      <path id="Trazado_8370" data-name="Trazado 8370" d="M114.95,207.372c0,1.715-.9,3.105-2.011,3.105s-2.011-1.39-2.011-3.105.9-3.105,2.011-3.105,2.011,1.39,2.011,3.105" transform="translate(-98.44 -181.27)" fill="#27427a"/>
+      <path id="Trazado_8371" data-name="Trazado 8371" d="M264.157,207.372c0,1.715-.9,3.105-2.011,3.105s-2.011-1.39-2.011-3.105.9-3.105,2.011-3.105,2.011,1.39,2.011,3.105" transform="translate(-230.849 -181.27)" fill="#27427a"/>
+      <path id="Trazado_8372" data-name="Trazado 8372" d="M106.07,285.635h22.111s-1.161,12.351-10.745,12.351-11.366-12.351-11.366-12.351" transform="translate(-94.128 -253.478)" fill="#27427a"/>
+      <path id="Trazado_8373" data-name="Trazado 8373" d="M138.122,342.652a12.177,12.177,0,0,1,7.984-2.33c4.848.282,6.761,3.039,6.761,3.039a9.072,9.072,0,0,1-6.761,3.137,9.426,9.426,0,0,1-7.984-3.845" transform="translate(-122.572 -301.989)" fill="#edaf8c"/>
+    </g>
+  </g>
+</svg>

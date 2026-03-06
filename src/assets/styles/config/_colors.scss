@@ -1,0 +1,46 @@
+$color-primary: hsl(179, 58%, 47%);
+$color-primary-darkest: adjust-color($color-primary, $lightness: -35%);
+$color-primary-darker: adjust-color($color-primary, $lightness: -20%);
+$color-primary-dark: adjust-color($color-primary, $lightness: -10%);
+$color-primary-light: adjust-color($color-primary, $lightness: 15%);
+$color-primary-lighter: adjust-color($color-primary, $lightness: 35%);
+$color-primary-lightest: adjust-color($color-primary, $lightness: 45%);
+$color-primary-alpha: scale-color($color-primary, $alpha: -50%);
+
+$color-secondary: hsl(15, 15%, 69%);
+$color-secondary-darker: adjust-color($color-secondary, $lightness: -20%);
+$color-secondary-dark: adjust-color($color-secondary, $lightness: -5%);
+$color-secondary-light: adjust-color($color-secondary, $lightness: 5%);
+$color-secondary-lighter: adjust-color($color-secondary, $lightness: 20%);
+
+$color-tertiary: hsl(216, 18%, 31%);
+$color-tertiary-darkest: adjust-color($color-tertiary, $lightness: -20%);
+$color-tertiary-darker: adjust-color($color-tertiary, $lightness: -15%);
+$color-tertiary-dark: adjust-color($color-tertiary, $lightness: -10%);
+$color-tertiary-light: adjust-color($color-tertiary, $lightness: 0%);
+$color-tertiary-lighter: adjust-color($color-tertiary, $lightness: 30%);
+$color-tertiary-lightest: adjust-color($color-tertiary, $lightness: 65%);
+
+$color-neutral-mid-darker: hsl(214, 11%, 57%);
+$color-neutral-mid-dark: hsl(210, 11%, 71%);
+$color-neutral-mid: hsl(210, 14%, 83%);
+$color-neutral-mid-light: hsl(210, 14%, 89%);
+$color-neutral-light: hsl(210, 15%, 88%);
+$color-neutral-lighter: hsl(213, 23%, 92%);
+$color-neutral-lightest: hsl(210, 14%, 98%);
+
+$color-neutral-darker: hsl(206, 14%, 10%);
+$color-neutral-dark: hsl(210, 9%, 31%);
+$color-neutral: hsl(214, 11%, 57%);
+
+$color-danger: #e57373;
+$color-danger-dark: adjust-color($color-danger, $lightness: -10%);
+$color-danger-light: adjust-color($color-danger, $lightness: 25%);
+
+$color-warning: #ffb74d;
+$color-warning-dark: adjust-color($color-warning, $lightness: -10%);
+$color-warning-light: adjust-color($color-warning, $lightness: 25%);
+
+:root {
+  --color-primary: #{$color-primary};
+}

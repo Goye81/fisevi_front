@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="45.994" height="53.568" viewBox="0 0 45.994 53.568">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectángulo_3211" data-name="Rectángulo 3211" width="45.994" height="53.568" fill="none"/>
+    </clipPath>
+  </defs>
+  <g id="_3" data-name="3" transform="translate(0)">
+    <g id="Grupo_5732" data-name="Grupo 5732" transform="translate(0 0)" clip-path="url(#clip-path)">
+      <path id="Trazado_8380" data-name="Trazado 8380" d="M48.557,82.379l2.226,27.144c.423,7.537,11.231,11.237,19.861,10.008-10.124-5.018-16.966-18.789-22.086-37.152" transform="translate(-43.09 -73.105)" fill="#acacd1"/>
+      <path id="Trazado_8381" data-name="Trazado 8381" d="M45.994,23A23,23,0,1,1,23,0a23,23,0,0,1,23,23" fill="#d3e558"/>
+      <path id="Trazado_8382" data-name="Trazado 8382" d="M45.994,90.276a23,23,0,1,1-23-23,23,23,0,0,1,23,23" transform="translate(0 -59.705)" fill="#e6f962"/>
+      <rect id="Rectángulo_3208" data-name="Rectángulo 3208" width="6.019" height="2.047" transform="translate(28.867 25.621)" fill="#27427a"/>
+      <rect id="Rectángulo_3209" data-name="Rectángulo 3209" width="6.019" height="2.047" transform="translate(11.942 25.291)" fill="#27427a"/>
+      <rect id="Rectángulo_3210" data-name="Rectángulo 3210" width="16.787" height="2.047" transform="translate(14.603 36.26)" fill="#27427a"/>
+    </g>
+  </g>
+</svg>

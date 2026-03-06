@@ -1,0 +1,28 @@
+[
+  {
+    "header": "Nombre",
+    "allowSort": true,
+    "currentSort": true,
+    "sortAsc": true,
+    "type": "link",
+    "key": "name"
+  },
+  {
+    "header": "Miniatura",
+    "allowSort": false,
+    "currentSort": false,
+    "sortAsc": true,
+    "className": "center",
+    "type": "image",
+    "key": "thumbnail"
+  },
+  {
+    "header": "Mis programas",
+    "allowSort": true,
+    "currentSort": false,
+    "sortAsc": true,
+    "className": "center",
+    "type": "number",
+    "key": "program"
+  }
+]

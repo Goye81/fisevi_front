@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="45.994" height="53.568" viewBox="0 0 45.994 53.568">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectángulo_3220" data-name="Rectángulo 3220" width="45.994" height="53.568" transform="translate(0.006)" fill="none"/>
+    </clipPath>
+  </defs>
+  <g id="_2" data-name="2" transform="translate(-0.006)">
+    <g id="Grupo_5751" data-name="Grupo 5751" clip-path="url(#clip-path)">
+      <path id="Trazado_8411" data-name="Trazado 8411" d="M5.473,9.274,7.7,36.418C8.122,43.955,18.93,47.655,27.56,46.426,17.436,41.408,10.594,27.637,5.474,9.274" fill="#acacd1"/>
+      <path id="Trazado_8412" data-name="Trazado 8412" d="M46,23A23,23,0,1,1,23,0h.006a23,23,0,0,1,23,23" fill="#e29460"/>
+      <path id="Trazado_8413" data-name="Trazado 8413" d="M46,30.571a23,23,0,1,1-23-23,23,23,0,0,1,23,23" fill="#f9b862"/>
+      <path id="Trazado_8414" data-name="Trazado 8414" d="M11.494,37.543c1.238,1.906,5.913,3.326,11.506,3.326s10.268-1.42,11.505-3.326Z" transform="translate(45.999 78.412) rotate(180)" fill="#27427a"/>
+      <path id="Trazado_8415" data-name="Trazado 8415" d="M17.666,27.333a3.937,3.937,0,0,0-3.691-3.326,3.936,3.936,0,0,0-3.69,3.326Z" transform="translate(-5.416 3.802) rotate(-13)" fill="#27427a"/>
+      <path id="Trazado_8416" data-name="Trazado 8416" d="M35.813,27.333a3.937,3.937,0,0,0-3.691-3.326,3.936,3.936,0,0,0-3.69,3.326Z" transform="translate(10.107 -9.06) rotate(19)" fill="#27427a"/>
+    </g>
+  </g>
+</svg>

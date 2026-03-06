@@ -1,0 +1,69 @@
+$fonts-path: '@/assets/fonts';
+
+$font-size-2xs: 0.6rem;
+$font-size-xs: 8px;
+$font-size-s: 12px;
+$font-size-m: 16px;
+$font-size-l: 20px;
+$font-size-xl: 24px;
+$font-size-2xl: 28px;
+$font-size-3xl: 2rem;
+
+$font-spacing-2xs: 0.25em;
+$font-spacing-xs: 0.5em;
+$font-spacing-s: 0.75em;
+$font-spacing-m: 1em;
+$font-spacing-l: 1.5em;
+$font-spacing-xl: 2em;
+$font-spacing-2xl: 3em;
+
+@font-face {
+  font-family: 'Inter';
+  src: url('#{$fonts-path}/Inter-Light.woff') format('woff'),
+  url('#{$fonts-path}/Inter-Light.woff2') format('woff2');
+  font-weight: 200;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('#{$fonts-path}/Inter-Regular.woff') format('woff'),
+  url('#{$fonts-path}/Inter-Regular.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('#{$fonts-path}/Inter-Semibold.woff') format('woff'),
+  url('#{$fonts-path}/Inter-Semibold.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('#{$fonts-path}/Inter-Bold.woff') format('woff'),
+  url('#{$fonts-path}/Inter-bold.woff2') format('woff2');
+  font-weight: bold;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('#{$fonts-path}/Inter-ExtraBold.woff') format('woff'),
+  url('#{$fonts-path}/Inter-ExtraBold.woff2') format('woff2');
+  font-weight: 800;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('#{$fonts-path}/Inter-Black.woff') format('woff'),
+  url('#{$fonts-path}/Inter-Black.woff2') format('woff2');
+  font-weight: 900;
+  font-style: normal;
+}
+
+
+$font-family-primary: Inter, Helvetica, Arial, sans-serif;

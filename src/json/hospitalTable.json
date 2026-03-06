@@ -1,0 +1,18 @@
+[
+  {
+    "header": "Nombre",
+    "allowSort": true,
+    "currentSort": true,
+    "sortAsc": true,
+    "type": "link",
+    "key": "name"
+  },
+  {
+    "header": "Provincia",
+    "allowSort": true,
+    "currentSort": false,
+    "sortAsc": true,
+    "className": "center",
+    "key": "province"
+  }
+]

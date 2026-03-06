@@ -1,0 +1,26 @@
+[
+  {
+    "header": "Nombre completo",
+    "allowSort": true,
+    "currentSort": true,
+    "sortAsc": true,
+    "type": "link",
+    "key": "name"
+  },
+  {
+    "header": "Hospital",
+    "allowSort": true,
+    "currentSort": false,
+    "sortAsc": true,
+    "key": "hospital"
+  },
+  {
+    "header": "Administrador",
+    "allowSort": true,
+    "currentSort": false,
+    "sortAsc": true,
+    "className": "center",
+    "type": "booleanBadge",
+    "key": "isAdmin"
+  }
+]

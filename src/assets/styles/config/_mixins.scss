@@ -1,0 +1,270 @@
+@mixin professionalPageStructure {
+  display: grid;
+  grid-template-columns: auto;
+  grid-template-rows: auto 1fr;
+
+  .SearchBar,
+  .SearchBarPatients,
+  .container {
+    padding: 2rem;
+  }
+
+  .SearchBar,
+  .SearchBarPatients,
+  .ExercisesTable,
+  .container>h2,
+  .buttonContainer {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+  }
+
+  .container {
+    width: calc(100vw - 250px);
+    background-color: white;
+
+    .ExercisesTable {
+      margin-bottom: 2rem;
+    }
+
+    @media (max-width: ($md + 'px')) {
+      width: 100vw;
+    }
+  }
+}
+
+@mixin saveSection {
+  display: flex;
+  justify-content: flex-end;
+}
+
+@mixin formGridConfig {
+  display: grid;
+  grid-template-columns: 7rem 1fr;
+  gap: 2rem 3rem;
+}
+
+@mixin formInput {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.5rem;
+  border: 1px solid $color-neutral-mid-dark;
+  border-radius: 0.25rem;
+  cursor: pointer;
+}
+
+@mixin footerForm {
+  padding: 2rem;
+
+  .formContent {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+
+    .SimpleSwitch {
+      width: 300px;
+    }
+  }
+}
+
+@mixin borderTop {
+  border: solid $color-neutral-light;
+  border-width: 2px 0 0;
+}
+
+@mixin rangeTrack {
+  height: 1rem;
+  border-radius: 0.5rem;
+}
+
+@mixin rangeThumb {
+  border: none;
+  border-radius: 50%;
+  background-color: $color-neutral-dark;
+  background-position: center;
+  background-size: cover;
+  height: 2rem;
+  width: 2rem;
+}
+
+@mixin helpMessage {
+  margin: 0;
+
+  &:not(:empty) {
+    padding: 0.4rem 0.6rem 0.2rem 2rem;
+    margin: 0 0 0 -0.5rem;
+    color: #ee7c7c;
+    font-size: 0.9rem;
+    font-weight: normal;
+    background: url('@/assets/images/icons/alert.svg') no-repeat top 8px left 10px;
+    background-size: 1rem;
+    position: relative;
+
+  }
+}
+
+@mixin defaultWidth {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+@mixin bodyWidth {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+@mixin achievementPanel {
+  .title {
+    display: flex;
+    flex-direction: column;
+    line-height: 2.3rem;
+    padding: 0 1rem;
+  }
+
+  p {
+    margin: 0;
+    font-size: 1.2rem;
+    color: $color-neutral;
+  }
+
+  .score {
+    color: $color-primary;
+    font-weight: bold;
+    font-size: 1.5rem;
+
+    &.total {
+      margin-top: 1rem;
+      font-size: 2rem;
+    }
+  }
+
+  .icon {
+    margin: 3rem auto;
+    width: 12rem;
+    aspect-ratio: 4 / 3;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+  }
+
+  .SimpleButton {
+    margin: 4rem auto 2rem;
+  }
+}
+
+@mixin loginButton {
+  position: relative;
+
+  .help-message:not(:empty) {
+    margin-bottom: $spacing-xl;
+  }
+
+  &:after {
+    content: '';
+    position: absolute;
+    top: $font-spacing-xl;
+    right: 0;
+    width: calc(100% - 35px);
+    background-color: $color-neutral-dark;
+    height: 1px;
+  }
+
+  :deep(.input) {
+    border-radius: 0;
+    border: none;
+    box-shadow: none;
+    background-color: transparent;
+    height: 25px;
+    display: flex;
+    gap: 0.8rem;
+
+    label {
+      border: none;
+    }
+
+    input {
+      background-color: #cee;
+      border-radius: 3px;
+      padding: $font-spacing-s;
+      font-size: 0.9rem;
+      flex: 1;
+    }
+  }
+
+  .Tag {
+    padding: 0;
+  }
+}
+
+@mixin alertBanner {
+  display: grid;
+  place-items: center;
+
+  .levelAlertContent {
+    background-color: $color-danger-light;
+    padding: 1rem;
+    border-radius: 0.5rem;
+    color: $color-danger;
+    display: grid;
+    grid-template-columns: 2rem auto;
+    gap: 1rem;
+    align-items: center;
+    max-width: 500px;
+
+    .info {
+      height: 2rem;
+      filter: hue-rotate(180deg) brightness(90%);
+    }
+  }
+}
+
+@mixin dateInput {
+  padding-bottom: 0.5rem;
+
+  label {
+    display: block;
+    margin: 0 0 0.3rem;
+  }
+
+  :deep(.dp__pointer),
+  :deep(.dp__disabled) {
+    height: 42px !important;
+  }
+
+  :deep(.dp__input) {
+    font-family: $font-family-primary;
+  }
+
+  .help-message {
+    @include helpMessage;
+
+    &:not(:empty) {
+      margin: 0 0 -0.7rem;
+    }
+  }
+}
+
+@mixin modalPreview {
+  @media #{$breakpoint-md-max} {
+    .Modal {
+      padding: 0;
+    }
+  }
+
+  iframe {
+    all: unset;
+    width: 100%;
+    height: 100%;
+  }
+
+  p.loading {
+    margin: 0;
+    display: grid;
+    place-items: center;
+    height: 100%;
+  }
+}

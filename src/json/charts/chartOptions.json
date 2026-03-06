@@ -1,0 +1,13 @@
+{
+  "chart": { "height": 250 },
+  "tooltip": { "pointFormat": "Sesiones: <b>{point.y}</b>" },
+  "title": { "text": null },
+  "colors": ["hsl(179, 58%, 47%)"],
+  "xAxis": { "categories": [ ] },
+  "yAxis": { "min": 0, "title": { "text": null }, "gridLineColor": "rgba(0,0,0,0)" },
+  "plotOptions": { "column": { "pointPadding": 0.2, "borderWidth": 0 } },
+  "credits": { "enabled": false },
+  "legend": { "enabled": false },
+  "accessibility": { "enabled": false },
+  "series": []
+}

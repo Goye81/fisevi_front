@@ -1,0 +1,35 @@
+[
+  {
+    "header": "Cuándo",
+    "allowSort": false,
+    "currentSort": true,
+    "type": "link",
+    "requiredKey": "before",
+    "key": "date"
+  },
+  {
+    "header": "Duración",
+    "allowSort": false,
+    "key": "duration"
+  },
+  {
+    "header": "Nivel",
+    "allowSort": false,
+    "type": "number",
+    "key": "level"
+  },
+  {
+    "header": "Antes",
+    "allowSort": false,
+    "type": "progress",
+    "maxValue": 10,
+    "key": "before"
+  },
+  {
+    "header": "Después",
+    "allowSort": false,
+    "type": "progress",
+    "maxValue": 10,
+    "key": "after"
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "header": "Periodo",
+    "allowSort": false,
+    "currentSort": true,
+    "sortAsc": true,
+    "key": "period"
+  },
+  {
+    "header": "Nombre",
+    "allowSort": false,
+    "currentSort": true,
+    "sortAsc": true,
+    "type": "link",
+    "key": "name"
+  },
+  {
+    "header": "Asignado por",
+    "currentSort": true,
+    "sortAsc": true,
+    "allowSort": false,
+    "key": "asignatedBy"
+  }
+]
